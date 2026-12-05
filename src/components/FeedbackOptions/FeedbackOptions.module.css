@@ -1,0 +1,17 @@
+.list {
+    display: flex;
+    column-gap: 8px;
+    justify-content: start;
+    padding: 0;
+    list-style: none;
+}
+
+.btn {
+    background-color: #fff;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-size: 16px;
+    font-weight: 500;
+    box-shadow: 0 1px 1px 0 gray;
+}
