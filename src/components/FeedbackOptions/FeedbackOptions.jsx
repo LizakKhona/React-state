@@ -1,16 +1,23 @@
 import s from "./FeedbackOptions.module.css"
 
 
-export const FeedbackOptions = ({ options, onLeaveFeedback }) => {
+export const FeedbackOptions = ({
+  onGoodChange,
+  onNeutralChange,
+  onBadChange,
+}) => {
   return (
     <ul className={s.list}>
-      <button onClick={() => onLeaveFeedback(options.good)} className={s.btn}>
+      <button onClick={onGoodChange} className={s.btn}>
         Good
       </button>
-      <button onClick={() => onLeaveFeedback(options.neutral)} className={s.btn}>
+      <button
+        onClick={onNeutralChange}
+        className={s.btn}
+      >
         Neutral
       </button>
-      <button onClick={() => onLeaveFeedback(options.bad)} className={s.btn}>
+      <button onClick={onBadChange} className={s.btn}>
         Bad
       </button>
     </ul>
