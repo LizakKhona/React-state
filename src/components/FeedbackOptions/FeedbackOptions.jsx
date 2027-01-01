@@ -1,25 +1,25 @@
+import { useContext } from "react";
 import s from "./FeedbackOptions.module.css"
+import { StatisticsContext } from "../StatisticsContext/StatisticsContext";
 
 
 export const FeedbackOptions = ({
-  onGoodChange,
-  onNeutralChange,
-  onBadChange,
+  // onGoodChange,
+  // onNeutralChange,
+  // onBadChange,
 }) => {
+
+  const {good, setGood, neutral, setNeutral, bad, setBad} = useContext(StatisticsContext)
+
   return (
     <ul className={s.list}>
-      <button onClick={onGoodChange} className={s.btn}>
+      <button onClick={() => setGood(good + 1)} className={s.btn}>
         Good
       </button>
-      <button
-        onClick={onNeutralChange}
-        className={s.btn}
-      >
+      <button onClick={() => setNeutral(neutral + 1)} className={s.btn}>
         Neutral
       </button>
-      <button onClick={onBadChange} className={s.btn}>
-        Bad
-      </button>
+      <button onClick={() => setBad(bad + 1)} className={s.btn}>Bad</button>
     </ul>
   );
 };
